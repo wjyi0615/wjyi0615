@@ -6,15 +6,23 @@
 
 **Software Engineering · Chung-Ang University**
 
-I'm particularly interested in software architecture, DevOps, and infrastructure engineering.  
-I enjoy designing reliable systems, automating workflows, and exploring how software and infrastructure work together.
+I'm passionate about software architecture, DevOps, and building reliable systems.
 
-### Currently exploring
+## Engineering interests
 
-- **Architecture** — System design, distributed systems, and cloud architecture
-- **DevOps** — CI/CD, Infrastructure as Code, GitOps, and automation
-- **Infrastructure & reliability** — Private cloud, virtualization, backup and disaster recovery, observability
-- **AI** — Agentic AI and continual learning
+**🏗️ Software Architecture**<br>
+<sub>System Design · Distributed Systems · Cloud Architecture</sub>
+
+**⚙️ DevOps & Automation**<br>
+<sub>CI/CD · Infrastructure as Code · GitOps</sub>
+
+**🛡️ Infrastructure & Reliability**<br>
+<sub>Private Cloud · Virtualization · Backup & Disaster Recovery · Observability</sub>
+
+**🧠 Artificial Intelligence**<br>
+<sub>Agentic AI · Continual Learning</sub>
+
+---
 
 ### Technical skills
 
@@ -39,6 +47,8 @@ I enjoy designing reliable systems, automating workflows, and exploring how soft
 </p>
 
 <sub>Also familiar with Spring Boot and MySQL through team projects.</sub>
+
+---
 
 ### Selected projects
 
