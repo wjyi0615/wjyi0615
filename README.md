@@ -6,9 +6,11 @@
 
 **Software Engineering · Chung-Ang University**
 
-I'm passionate about **software architecture, DevOps, and building reliable systems**.
+I'm passionate about **software architecture, DevOps, and building secure, reliable systems**.
 
-While preparing for Korea's Grade 5 civil service examination in the data track, I studied **information security, database systems, and artificial intelligence** in depth. This gave me a strong theoretical foundation in cryptography, access control, transaction management, concurrency control, and machine learning — knowledge I aim to bring into secure, reliable, and maintainable software systems.
+Alongside my undergraduate studies, I prepared for Korea's Grade 5 civil service examination in the data track, studying **information security, database systems, and artificial intelligence** in depth. Information security became a particular interest of mine, connecting the principles of attacks and defenses with organizational security management.
+
+My studies cover **cryptography, network and system security, and access control**, including encryption, digital signatures, TLS, firewalls, IDS/IPS, and VPNs. I've also studied Korea's Personal Information Protection Act, the three major data laws, the AI Basic Act, and ISMS-P, developing an understanding of both **technical and administrative safeguards**. I believe security is fundamental to building systems that users can trust.
 
 ### Engineering interests
 
