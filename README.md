@@ -17,6 +17,7 @@ My studies cover **cryptography, network and system security, and access control
 - 🏗️ I'm interested in **Software Architecture**, especially system design and distributed systems.
 - ⚙️ I'm exploring **DevOps & Automation** through CI/CD, Infrastructure as Code, and GitOps.
 - ☁️ I'm drawn to **Infrastructure & Reliability**, including private cloud, virtualization, observability, and disaster recovery.
+- 🔐 I'm interested in **Information Security**, especially cryptography, network and system security, access control, and security governance.
 - 🧠 I'm curious about **Artificial Intelligence**, particularly Agentic AI and continual learning.
 
 ---
