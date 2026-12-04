@@ -12,6 +12,17 @@ Alongside my undergraduate studies, I prepared for Korea's Grade 5 civil service
 
 My studies cover **cryptography, network and system security, and access control**, including encryption, digital signatures, TLS, firewalls, IDS/IPS, and VPNs. I've also studied Korea's Personal Information Protection Act, the three major data laws, the AI Basic Act, and ISMS-P, developing an understanding of both **technical and administrative safeguards**. I believe security is fundamental to building systems that users can trust.
 
+<details>
+<summary>한국어 자기소개 · Korean introduction</summary>
+
+중앙대학교 소프트웨어학부에 재학 중이며, **소프트웨어 아키텍처와 DevOps, 안전하고 신뢰할 수 있는 시스템 설계**에 관심이 있습니다.
+
+학부 공부와 병행하여 5급 기술직 공채 데이터직을 준비하며 **정보보호론, 데이터베이스론, 인공지능**을 체계적으로 학습했습니다. 특히 정보보호론에 많은 시간을 투자하며 공격 원리와 대응 기술, 조직 차원의 정보보호 관리체계를 연결해 이해하고자 노력했습니다.
+
+암호학에서는 대칭키·공개키 암호화, 해시 함수, 전자서명과 인증서를, 네트워크·시스템 보안에서는 TLS, 방화벽, IDS/IPS, VPN, 접근통제와 권한관리를 학습했습니다. 또한 개인정보보호법, 데이터 3법, 인공지능기본법, ISMS-P를 공부하며 **기술적·관리적 보호조치를 함께 이해하는 역량**을 쌓았습니다. 이러한 지식을 바탕으로 사용자가 신뢰할 수 있는 시스템을 만들고자 합니다.
+
+</details>
+
 ### Engineering interests
 
 - 🏗️ I'm interested in **Software Architecture**, especially system design and distributed systems.
