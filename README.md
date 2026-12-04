@@ -8,19 +8,14 @@
 
 I'm passionate about software architecture, DevOps, and building reliable systems.
 
-## Engineering interests
+### Engineering interests
 
-**🏗️ Software Architecture**<br>
-<sub>System Design · Distributed Systems · Cloud Architecture</sub>
-
-**⚙️ DevOps & Automation**<br>
-<sub>CI/CD · Infrastructure as Code · GitOps</sub>
-
-**🛡️ Infrastructure & Reliability**<br>
-<sub>Private Cloud · Virtualization · Backup & Disaster Recovery · Observability</sub>
-
-**🧠 Artificial Intelligence**<br>
-<sub>Agentic AI · Continual Learning</sub>
+| **Area** | **Focus** |
+| :--- | :--- |
+| **Software Architecture** | System Design, Distributed Systems, Cloud Architecture |
+| **DevOps & Automation** | CI/CD, Infrastructure as Code, GitOps |
+| **Infrastructure & Reliability** | Private Cloud, Virtualization, Backup & Disaster Recovery, Observability |
+| **Artificial Intelligence** | Agentic AI, Continual Learning |
 
 ---
 
