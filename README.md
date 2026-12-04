@@ -6,7 +6,9 @@
 
 **Software Engineering · Chung-Ang University**
 
-I'm passionate about software architecture, DevOps, and building reliable systems.
+I'm passionate about **software architecture, DevOps, and building reliable systems**.
+
+While preparing for Korea's Grade 5 civil service examination in the data track, I studied **information security, database systems, and artificial intelligence** in depth. This gave me a strong theoretical foundation in cryptography, access control, transaction management, concurrency control, and machine learning — knowledge I aim to bring into secure, reliable, and maintainable software systems.
 
 ### Engineering interests
 
@@ -19,9 +21,9 @@ On the infrastructure side, I'm interested in **private cloud, virtualization, a
 ### Technical skills
 
 - ⚙️ I work with `Python`, `C++`, `Java`, `TypeScript`, and `JavaScript`.
-- 🛠️ I build web applications with **React** and **Flask**, and machine learning models with **PyTorch** and **Scikit-learn**.
+- 🛠️ I develop web applications with **React**, **Spring Boot**, and **Flask**, and machine learning models with **PyTorch** and **Scikit-learn**.
 - ☁️ I work with `Linux`, `Docker`, `Google Cloud`, and `GitHub Actions` for infrastructure and automation.
-- 🗄️ I've used `PostgreSQL`, `Firestore`, `BigQuery`, and `SQLite` in my projects.
+- 🗄️ I work with `MySQL`, `PostgreSQL`, `Firestore`, `BigQuery`, and `SQLite`.
 
 ---
 
