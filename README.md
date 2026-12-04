@@ -6,10 +6,8 @@
 
 **Software Engineering · Chung-Ang University**
 
-데이터와 인공지능, 인프라 운영에 관심을 가지고 있습니다.  
-새로운 기술을 학습하고 실제로 동작하는 시스템으로 구현하는 것을 좋아합니다.
-
-<sub>이우중 · 중앙대학교 소프트웨어학부 · 2022 – Present</sub>
+I'm particularly interested in software architecture, DevOps, and infrastructure engineering.  
+I enjoy designing reliable systems, automating workflows, and exploring how software and infrastructure work together.
 
 ### Technical skills
 
@@ -37,23 +35,20 @@
 
 ### Currently exploring
 
-- **Infrastructure** — Private cloud, virtualization, OpenStack
-- **Reliability & automation** — Backup, disaster recovery, observability, Terraform, Ansible, Argo CD, GitOps
-- **AI** — Agentic AI, continual learning
-
-### Certifications
-
-`SQLD` · `ADsP`
+- **Architecture** — System design, distributed systems, and cloud architecture
+- **DevOps** — CI/CD, Infrastructure as Code, GitOps, and automation
+- **Infrastructure & reliability** — Private cloud, virtualization, backup and disaster recovery, observability
+- **AI** — Agentic AI and continual learning
 
 ### Selected projects
 
 | Project | Description |
 | :--- | :--- |
-| [FinRecover](https://github.com/wjyi0615/finrecover) | PostgreSQL 백업 및 복구 준비 자동화 도구 · 개발 중 |
-| [SyncGaze](https://github.com/wjyi0615/SyncGaze) | 웹캠 시선 추적 기반 FPS 훈련 및 분석 |
-| [Justick AI](https://github.com/wjyi0615/Justick_AI) | 농산물 가격 예측 및 지속학습 |
-| [ETF Surf](https://wjyi0615.github.io/etf-surf/) | ETF 탐색 및 비교 웹서비스 |
-| [KOSPI200 ETF LAB](https://wjyi0615.github.io/KOSPI200-ETF-LAB/) | ETF 성과 분석 및 데이터 갱신 자동화 |
+| [FinRecover](https://github.com/wjyi0615/finrecover) | PostgreSQL backup and recovery readiness automation · In development |
+| [SyncGaze](https://github.com/wjyi0615/SyncGaze) | Webcam-based eye tracking for FPS training and analytics |
+| [Justick AI](https://github.com/wjyi0615/Justick_AI) | Agricultural price forecasting with continual learning |
+| [ETF Surf](https://wjyi0615.github.io/etf-surf/) | ETF discovery and comparison web application |
+| [KOSPI200 ETF LAB](https://wjyi0615.github.io/KOSPI200-ETF-LAB/) | ETF performance analysis and automated data updates |
 
 ---
 
