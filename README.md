@@ -1,109 +1,92 @@
-<div align="center">
+<sub>PORTFOLIO / SELECTED WORK</sub>
 
-<sub>SYSTEMS · DATA · SOFTWARE</sub>
+# WooJoong Yi
 
-# WooJoong Yi · 이우중
+이우중 · Software Engineering, Chung-Ang University
 
-**Building reliable systems with data and code.**
+시스템 운영 자동화, 데이터 분석, 머신러닝을 공부하고 프로젝트로 구현합니다.
 
-Software Engineering at Chung-Ang University<br>
-Infrastructure, automation, and applied machine learning.
+<br>
 
-[Selected work](#selected-work) · [Engineering toolkit](#engineering-toolkit) · [Learning](#learning)
+## 01 — In development
 
-</div>
+<sub>INFRASTRUCTURE & DATA PROTECTION</sub>
 
----
+### FinRecover
 
-## Currently building
+PostgreSQL과 Restic을 연결하는 경량 백업·복구 준비 도구. 백업 이력, 증거 수집, 서명 기능을 중심으로 개발하고 있습니다.
 
-<a href="https://github.com/wjyi0615/finrecover"><img src="assets/profile/finrecover.svg" width="100%" alt="FinRecover backup workflow: PostgreSQL, Restic, SQLite, and planned restore" /></a>
+```sh
+finrecover validate --json
+finrecover doctor --json
+finrecover status
+```
 
-### [FinRecover](https://github.com/wjyi0615/finrecover)
+<sub>Python / PostgreSQL / Restic / SQLite</sub>
 
-**Don't just back up. Be ready to recover.**
+**Experimental** · 백업 기능 구현, 복구·검증 기능은 개발 중입니다.
 
-PostgreSQL 백업과 Restic 기반 저장소를 연결하는 경량 인프라 운영 도구입니다. 백업 이력, 증거 수집 및 서명 기능을 개발하며 복구 준비 상태를 검증할 수 있는 워크플로를 지향합니다.
+[Repository](https://github.com/wjyi0615/finrecover) &nbsp;·&nbsp; [Architecture](https://github.com/wjyi0615/finrecover/blob/main/docs/architecture.md) &nbsp;·&nbsp; [Roadmap](https://github.com/wjyi0615/finrecover/blob/main/ROADMAP.md)
 
-`Python` `PostgreSQL` `Restic` `SQLite` `Docker`
+<br>
 
-**Status:** Experimental · 백업 기능 구현, 제품 수준의 복구 및 검증은 개발 예정.
+## 02 — Selected work
 
-[Source](https://github.com/wjyi0615/finrecover) · [Architecture](https://github.com/wjyi0615/finrecover/blob/main/docs/architecture.md) · [Roadmap](https://github.com/wjyi0615/finrecover/blob/main/ROADMAP.md)
+<a href="https://github.com/wjyi0615/SyncGaze"><img src="https://github.com/user-attachments/assets/6d86c1f0-3e2b-4e54-be9a-1b6f0510a29b" width="100%" alt="SyncGaze project screenshot from its repository" /></a>
 
-## Selected work
+<sub>01 / HUMAN–COMPUTER INTERACTION</sub>
+
+### SyncGaze
+
+웹캠 시선 추적을 활용한 FPS 훈련 및 분석 프로젝트. 캘리브레이션부터 훈련, 세션 결과 분석까지 하나의 흐름으로 연결했습니다.
+
+<sub>React / TypeScript / WebGazer / Firebase</sub>
+
+[Project & screenshots](https://github.com/wjyi0615/SyncGaze)
+
+<br>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/wjyi0615/SyncGaze"><img src="assets/profile/syncgaze.svg" width="100%" alt="SyncGaze conceptual eye-tracking diagram" /></a>
-
-### [SyncGaze](https://github.com/wjyi0615/SyncGaze)
-
-**Eye-tracking & training analytics**
-
-시선 캘리브레이션, FPS 훈련 및 세션 분석을 연결하는 웹 기반 연구 프로젝트.
-
-<sub>React · TypeScript · WebGazer · Firebase</sub>
-
-[Source & in-game screenshots](https://github.com/wjyi0615/SyncGaze)
+<a href="https://wjyi0615.github.io/etf-surf/"><img src="https://raw.githubusercontent.com/wjyi0615/etf-surf/main/docs/screenshots/topics.png" width="100%" alt="ETF Surf archived interface screenshot" /></a>
+<br><sub>02 / FINANCIAL DATA</sub>
+<h3>ETF Surf</h3>
+<p>ETF의 투자 구조와 위험을 탐색하고 비교하는 학습 웹사이트.</p>
+<p><sub>JavaScript / Python / GitHub Actions</sub></p>
+<p><a href="https://wjyi0615.github.io/etf-surf/">Live site</a> · <a href="https://github.com/wjyi0615/etf-surf">Code</a></p>
+<sub>Screenshot from an earlier design.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/wjyi0615/Justick_AI"><img src="assets/profile/justick.svg" width="100%" alt="Justick conceptual forecasting pipeline" /></a>
-
-### [Justick AI](https://github.com/wjyi0615/Justick_AI)
-
-**Adaptive time-series forecasting**
-
-농산물 가격의 단기 추세와 계절성을 반영하는 예측 시스템. 데이터 분석 및 머신러닝 담당.
-
-<sub>Python · PyTorch · XGBoost · LSTM + EWC</sub>
-
-[Source](https://github.com/wjyi0615/Justick_AI)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://wjyi0615.github.io/etf-surf/"><img src="assets/profile/etf-surf.svg" width="100%" alt="ETF Surf conceptual comparison interface" /></a>
-
-### [ETF Surf](https://github.com/wjyi0615/etf-surf)
-
-**Financial data exploration**
-
-국내 상장 ETF의 구조, 위험, 출처를 탐색하고 비교하는 금융 학습 웹서비스.
-
-<sub>JavaScript · Python · GitHub Actions · Pages</sub>
-
-[Live site](https://wjyi0615.github.io/etf-surf/) · [Source](https://github.com/wjyi0615/etf-surf)
-</td>
-<td width="50%" valign="top">
-<a href="https://wjyi0615.github.io/KOSPI200-ETF-LAB/"><img src="assets/profile/etf-lab.svg" width="100%" alt="KOSPI200 ETF LAB data pipeline" /></a>
-
-### [KOSPI200 ETF LAB](https://github.com/wjyi0615/KOSPI200-ETF-LAB)
-
-**Reproducible financial research**
-
-동일 지수를 추종하는 ETF의 가격 성과와 위험을 공통 거래기간으로 분석하는 자동화 프로젝트.
-
-<sub>Python · Data validation · GitHub Actions · Pages</sub>
-
-[Live site](https://wjyi0615.github.io/KOSPI200-ETF-LAB/) · [Source](https://github.com/wjyi0615/KOSPI200-ETF-LAB)
+<a href="https://wjyi0615.github.io/KOSPI200-ETF-LAB/"><img src="https://raw.githubusercontent.com/wjyi0615/KOSPI200-ETF-LAB/main/docs/performance.png" width="100%" alt="KOSPI200 ETF LAB repository performance figure" /></a>
+<br><sub>03 / QUANTITATIVE RESEARCH</sub>
+<h3>KOSPI200 ETF LAB</h3>
+<p>동일 지수를 추종하는 ETF의 가격 성과와 위험을 분석하는 자동화 프로젝트.</p>
+<p><sub>Python / Data validation / GitHub Actions</sub></p>
+<p><a href="https://wjyi0615.github.io/KOSPI200-ETF-LAB/">Live site</a> · <a href="https://github.com/wjyi0615/KOSPI200-ETF-LAB">Code</a></p>
 </td>
 </tr>
 </table>
 
-<sub>Project graphics are explanatory schematics, not screenshots or measured results.</sub>
+<br>
 
-## Engineering toolkit
+<sub>04 / MACHINE LEARNING</sub>
 
-| Area | Tools used in projects |
-| :--- | :--- |
-| Systems & automation | Python, PostgreSQL, Restic, SQLite, Docker, GitHub Actions |
-| Data & ML | PyTorch, XGBoost, Pandas, Scikit-learn |
-| Web & application | React, TypeScript, JavaScript, Firebase, Vite |
-| Collaboration & delivery | Git, GitHub, GitHub Pages |
+### Justick AI
 
-## Learning
+가락시장 농산물 가격을 예측하는 캡스톤 프로젝트. 작물별 모델 선정과 LSTM + EWC 기반 지속학습을 적용했습니다. 데이터 분석과 머신러닝을 담당했습니다.
+
+<sub>Python / PyTorch / XGBoost / Time series</sub>
+
+[Project](https://github.com/wjyi0615/Justick_AI)
+
+<br>
+
+---
+
+<sub>TOOLS & INTERESTS</sub>
+
+Python · TypeScript · React · PostgreSQL · Restic · PyTorch · GitHub Actions
 
 [Algorithm](https://github.com/wjyi0615/Algorithm) · [Agentic Design Patterns](https://github.com/wjyi0615/Agentic_Design_Patterns)
 
