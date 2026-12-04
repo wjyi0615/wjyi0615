@@ -12,9 +12,10 @@ While preparing for Korea's Grade 5 civil service examination in the data track,
 
 ### Engineering interests
 
-I'm fascinated by **software architecture** and how distributed systems are designed to scale and remain reliable. I'm also exploring **DevOps & automation**, particularly CI/CD, Infrastructure as Code, and GitOps.
-
-On the infrastructure side, I'm interested in **private cloud, virtualization, and system reliability**, with a focus on observability and disaster recovery. I'm also curious about **Agentic AI** and continual learning.
+- 🏗️ I'm interested in **Software Architecture**, especially system design and distributed systems.
+- ⚙️ I'm exploring **DevOps & Automation** through CI/CD, Infrastructure as Code, and GitOps.
+- ☁️ I'm drawn to **Infrastructure & Reliability**, including private cloud, virtualization, observability, and disaster recovery.
+- 🧠 I'm curious about **Artificial Intelligence**, particularly Agentic AI and continual learning.
 
 ---
 
