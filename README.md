@@ -2,7 +2,7 @@
      https://github.com/suryakantamangaraj/AwesomeGithubProfileTemplates
      Reference: https://github.com/caneco/caneco -->
 
-# Hi, I'm WooJoong Yi.
+# Hi, I'm WooJoong Lee.
 
 **Software Engineering · Chung-Ang University**
 
@@ -13,13 +13,13 @@
 
 ### Technical skills
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,ts,js,react,pytorch,flask,sklearn,linux,docker,gcp,githubactions,git,postgres,firebase,sqlite&amp;perline=9&amp;theme=dark" alt="Python, C++, Java, TypeScript, JavaScript, React, PyTorch, Flask, Scikit-learn, Linux, Docker, Google Cloud, GitHub Actions, Git, PostgreSQL, Firebase, SQLite" width="360" />
+**Languages** · Python, C++, Java, TypeScript, JavaScript  
+**AI & Data** · PyTorch, Scikit-learn, Pandas, XGBoost  
+**Web** · React, Flask  
+**Infrastructure** · Linux, Docker, Google Cloud, GitHub Actions  
+**Databases** · PostgreSQL, Firestore, BigQuery, SQLite
 
-- **Languages** — <sub>Python · C++ · Java · TypeScript · JavaScript</sub>
-- **Frameworks & libraries** — <sub>React · PyTorch · Flask · Scikit-learn · Pandas · XGBoost</sub>
-- **Infrastructure & DevOps** — <sub>Linux · Docker · Google Cloud · GitHub Actions · Git · Restic</sub>
-- **Database & storage** — <sub>PostgreSQL · Firebase / Firestore · BigQuery · SQLite</sub>
-- **Team project stack** — <sub>Spring Boot · MySQL (팀 프로젝트에서 접한 기술)</sub>
+<sub>Also familiar with Spring Boot and MySQL through team projects.</sub>
 
 ### Currently exploring
 
