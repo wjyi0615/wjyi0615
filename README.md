@@ -42,11 +42,10 @@ I have experience in Python-based machine learning, training automation, and clo
 
 | Project | Description |
 | :--- | :--- |
-| [Justick AI](https://github.com/wjyi0615/Justick_AI) | Price forecasting · Continual learning · Training automation |
-| [SyncGaze](https://github.com/wjyi0615/SyncGaze) | Eye-tracking analytics · Asynchronous cloud pipeline |
+| [Justick AI](https://github.com/wjyi0615/Justick_AI) | Price forecasting · MLflow tracking · Promotion gate · Daily automated training |
+| [SyncGaze](https://github.com/wjyi0615/SyncGaze) | FPS aim coaching · Model versioning · Release checks · Rollback |
 | [FinRecover](https://github.com/wjyi0615/finrecover) | PostgreSQL backup & recovery verification automation · In development |
 | [ETF Surf](https://wjyi0615.github.io/etf-surf/) | ETF discovery and comparison |
-| [KOSPI200 ETF LAB](https://wjyi0615.github.io/KOSPI200-ETF-LAB/) | ETF analytics and automated data updates |
 
 ---
 
