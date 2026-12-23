@@ -43,7 +43,7 @@ PostgreSQL 백업 복구 검증 CLI. 백업 파일이 있는지가 아니라 <b>
 
 ## 주로 쓰는 기술
 
-| | |
+| 분야 | 기술 |
 |---|---|
 | **언어** | Python, JavaScript |
 | **머신러닝** | scikit-learn, XGBoost, PyTorch |
