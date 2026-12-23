@@ -41,12 +41,12 @@ I have built automated training and deployment pipelines, release checks for mod
 
 ### Selected projects
 
-| Project | Description |
-| :--- | :--- |
-| [Justick AI](https://github.com/wjyi0615/Justick_AI) | Produce price forecasting · Retrains and deploys twice a day without a server · Publishes only forecasts that beat a baseline |
-| [SyncGaze](https://github.com/wjyi0615/SyncGaze) | FPS aim coaching · Model versioning, release checks and rollback · Found and fixed target leakage |
-| [FinRecover](https://github.com/wjyi0615/finrecover) | Checks that PostgreSQL backups can really be restored · In development |
-| [ETF Surf](https://wjyi0615.github.io/etf-surf/) | ETF discovery and comparison |
+| Preview | Project | Description |
+| :---: | :--- | :--- |
+| <a href="https://wjyi0615.github.io/Justick_AI/"><img src="assets/justick.png" width="240" alt="Justick AI home page"></a> | [Justick AI](https://github.com/wjyi0615/Justick_AI) | Produce price forecasting · Retrains and deploys twice a day without a server · Publishes only forecasts that beat a baseline<br>[Live](https://wjyi0615.github.io/Justick_AI/) |
+| <a href="https://youtu.be/lA-_gqKWqMo"><img src="assets/syncgaze.png" width="240" alt="SyncGaze training results"></a> | [SyncGaze](https://github.com/wjyi0615/SyncGaze) | FPS aim coaching · Model versioning, release checks and rollback · Found and fixed target leakage<br>[Demo video](https://youtu.be/lA-_gqKWqMo) |
+| <a href="https://github.com/wjyi0615/finrecover"><img src="assets/finrecover.png" width="240" alt="FinRecover recovery drill output"></a> | [FinRecover](https://github.com/wjyi0615/finrecover) | Checks that PostgreSQL backups can really be restored · In development |
+| <a href="https://wjyi0615.github.io/etf-surf/"><img src="assets/etf-surf.png" width="240" alt="ETF Surf home page"></a> | [ETF Surf](https://wjyi0615.github.io/etf-surf/) | ETF discovery and comparison |
 
 ---
 
