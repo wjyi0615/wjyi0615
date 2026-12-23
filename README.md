@@ -21,11 +21,11 @@ I have built automated training and deployment pipelines, release checks for mod
 
 ### Engineering interests & currently exploring
 
-- 🧠 **ML Infrastructure** — Experiment tracking & lineage ([MLflow](https://github.com/mlflow/mlflow), [MLMD](https://github.com/google/ml-metadata)), LLM routing ([LiteLLM](https://github.com/BerriAI/litellm)), model serving ([KServe](https://github.com/kserve/kserve), [BentoML](https://github.com/bentoml/BentoML), [vLLM](https://github.com/vllm-project/vllm)).
-- 🏗️ **Software Architecture & Reliability** — Distributed systems, observability, private cloud, virtualization, disaster recovery.
-- ⚙️ **DevOps & Automation** — CI/CD, GitOps, Terraform, Ansible.
-- 🔐 **Information Security** — Cryptography, system security, access control, privacy and ISMS-P.
-- 🤖 **AI** — Agentic AI, continual learning, spec-driven development (Kiro).
+- 🧠 **ML Infrastructure** — Experiment tracking & lineage ([MLflow](https://github.com/mlflow/mlflow)), model deployment (versioning, release checks, rollback), LLM routing (provider fallback).
+- 🏗️ **Software Architecture & Reliability** — Serverless pipelines, monitoring and alerts, backup and disaster recovery.
+- ⚙️ **DevOps & Automation** — CI/CD (GitHub Actions), infrastructure as code ([Terraform](https://github.com/wjyi0615/cloud-security-baseline/tree/main/terraform), [CloudFormation](https://github.com/wjyi0615/Justick_AI/blob/main/infra/mlflow-store.yaml)).
+- 🔐 **Information Security** — Access control and least privilege, security checks in CI, cryptography, privacy and ISMS-P.
+- 🤖 **AI** — Time-series forecasting, continual learning, AI-assisted development.
 
 ---
 
@@ -33,9 +33,9 @@ I have built automated training and deployment pipelines, release checks for mod
 
 - **Languages:** Python, C++, Java, TypeScript, JavaScript
 - **ML & MLOps:** PyTorch, Scikit-learn, XGBoost, MLflow
-- **Web:** FastAPI, React, Spring Boot, Flask
-- **Infrastructure:** Linux, Docker, GitHub Actions, AWS S3, Google Cloud
-- **Data:** MySQL, PostgreSQL, Firestore, BigQuery, SQLite
+- **Web:** FastAPI, Flask, React
+- **Infrastructure:** Linux, Docker, GitHub Actions, AWS, Google Cloud, Terraform, CloudFormation
+- **Data:** PostgreSQL, SQLite, Firestore
 
 ---
 
