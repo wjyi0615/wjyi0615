@@ -4,38 +4,40 @@
 
 # Hi, I'm WooJoong Lee.
 
-**Software Engineering · Chung-Ang University**
+**Software Engineering · Chung-Ang University** · [Blog (Tistory)](https://devlawyer.tistory.com)
 
-I like keeping models running well after launch, and I'm working toward becoming an **ML Infrastructure Engineer**. I'm also interested in **Software Architecture, DevOps, and Information Security**.
+I like building services people actually use, and keeping them running well after launch. I work across **React front ends, backend APIs, and automated deployment**, and I'm also interested in **Software Architecture, DevOps, and Information Security**.
 
-I have built automated training and deployment pipelines, release checks for models, and experiment records that show why each model shipped. While preparing for Korea's Grade 5 civil service examination (data track), I studied artificial intelligence, database systems, and information security in depth.
+I rebuilt a stopped capstone project into a service that updates itself every day, and I test how a ticket booking backend behaves when thousands of users arrive at once or a server dies in the middle of a payment. While preparing for Korea's Grade 5 civil service examination (data track), I studied database systems, information security, and artificial intelligence in depth.
 
-<details>
+<details open>
 <summary>한국어 자기소개 · Korean introduction</summary>
 
-만든 모델이 내일도 잘 돌아가게 하는 일에 끌리는, ML 인프라 엔지니어 지망생입니다. 학습과 배포를 자동화하고, 배포 전 검사를 만들고, 어떤 모델이 왜 배포됐는지 남기는 일을 해 왔습니다.
+사람들이 실제로 쓰는 서비스를 만들고, 만든 뒤에도 잘 돌아가게 하는 일을 좋아합니다. 멈춰 있던 캡스톤 프로젝트를 매일 스스로 갱신되는 서비스로 혼자 다시 만들었고, 이용자가 한꺼번에 몰리거나 결제 중에 서버가 꺼져도 예매가 정확한지 실험하고 있습니다.
 
-5급 기술직 공채 데이터직을 준비하며 인공지능, 데이터베이스론, 정보보호론을 심화 학습했습니다. 반복되는 작업을 자동화하고 AI를 더 쉽고 안정적으로 활용할 수 있는 시스템에 관심이 있습니다.
+5급 기술직 공채 데이터직을 준비하며 데이터베이스, 정보보호론, 인공지능을 심화 학습했습니다. 만들면서 배운 것은 [티스토리 블로그](https://devlawyer.tistory.com)에 기록합니다.
 
 </details>
 
 ### Engineering interests & currently exploring
 
-- 🧠 **ML Infrastructure** — Experiment tracking & lineage ([MLflow](https://github.com/mlflow/mlflow)), model deployment (versioning, release checks, rollback), LLM routing (provider fallback).
-- 🏗️ **Software Architecture & Reliability** — Serverless pipelines, monitoring and alerts, backup and disaster recovery.
+- 🌐 **Web & Backend** — REST APIs, React pages, page-load performance, concurrency control ([lock comparison](https://github.com/wjyi0615/ticketing-lab/blob/main/docs/experiments/02-lock-comparison.md)).
+- 🏗️ **Software Architecture & Reliability** — Waiting queues, idempotent payments and crash recovery, serverless pipelines, monitoring and alerts, backup and disaster recovery.
 - ⚙️ **DevOps & Automation** — CI/CD (GitHub Actions), infrastructure as code ([Terraform](https://github.com/wjyi0615/cloud-security-baseline/tree/main/terraform), [CloudFormation](https://github.com/wjyi0615/Justick_AI/blob/main/infra/mlflow-store.yaml)).
 - 🔐 **Information Security** — Access control and least privilege, security checks in CI, cryptography, privacy and ISMS-P.
-- 🤖 **AI** — Time-series forecasting, continual learning, AI-assisted development.
+- 🤖 **AI & ML** — Time-series forecasting, experiment tracking ([MLflow](https://github.com/mlflow/mlflow)), model release checks and rollback, AI-assisted development.
 
 ---
 
 ### Technical skills
 
-- **Languages:** Python, C++, Java, TypeScript, JavaScript
-- **ML & MLOps:** PyTorch, Scikit-learn, XGBoost, MLflow
-- **Web:** FastAPI, Flask, React
+- **Languages:** Java, Python, TypeScript, JavaScript, SQL, C++
+- **Backend:** Spring Boot, Spring Data JPA, FastAPI
+- **Frontend:** React
+- **Data:** PostgreSQL, Redis, SQLite, Firestore
 - **Infrastructure:** Linux, Docker, GitHub Actions, AWS, Google Cloud, Terraform, CloudFormation
-- **Data:** PostgreSQL, SQLite, Firestore
+- **Testing:** JUnit, pytest, Playwright, k6
+- **ML & MLOps:** PyTorch, Scikit-learn, XGBoost, MLflow
 
 ---
 
@@ -43,10 +45,10 @@ I have built automated training and deployment pipelines, release checks for mod
 
 | Preview | Project | Description |
 | :---: | :--- | :--- |
-| <a href="https://wjyi0615.github.io/Justick_AI/"><img src="assets/justick.png" width="240" alt="Justick AI home page"></a> | [Justick AI](https://github.com/wjyi0615/Justick_AI) | Produce price forecasting · Retrains and deploys twice a day without a server · Publishes only forecasts that beat a baseline<br>[Live](https://wjyi0615.github.io/Justick_AI/) |
-| <a href="https://youtu.be/lA-_gqKWqMo"><img src="assets/syncgaze.png" width="240" alt="SyncGaze training results"></a> | [SyncGaze](https://github.com/wjyi0615/SyncGaze) | FPS aim coaching · Model versioning, release checks and rollback · Found and fixed target leakage<br>[Demo video](https://youtu.be/lA-_gqKWqMo) |
-| <a href="https://github.com/wjyi0615/finrecover"><img src="assets/finrecover.png" width="240" alt="FinRecover recovery drill output"></a> | [FinRecover](https://github.com/wjyi0615/finrecover) | Checks that PostgreSQL backups can really be restored · In development |
-| <a href="https://wjyi0615.github.io/etf-surf/"><img src="assets/etf-surf.png" width="240" alt="ETF Surf home page"></a> | [ETF Surf](https://wjyi0615.github.io/etf-surf/) | ETF discovery and comparison |
+| <a href="https://wjyi0615.github.io/Justick_AI/"><img src="assets/justick.png" width="240" alt="Justick AI home page"></a> | [딱대 (Justick AI)](https://github.com/wjyi0615/Justick_AI) | Wholesale produce prices and forecasts · Started as a 3-person capstone, then rebuilt alone from data collection to API, React pages and deployment · Updates twice a day without a server · Publishes only forecasts that beat a baseline<br>[Live](https://wjyi0615.github.io/Justick_AI/) |
+| <a href="https://github.com/wjyi0615/ticketing-lab"><img src="assets/ticketing-lab.png" width="240" alt="ticketing-lab experiment results"></a> | [ticketing-lab](https://github.com/wjyi0615/ticketing-lab) | Seat booking backend in Java and Spring Boot · Breaks it on purpose, then fixes it: double booking, traffic spikes, crashes during payment<br>[Experiments](https://github.com/wjyi0615/ticketing-lab#실험) |
+| <a href="https://youtu.be/lA-_gqKWqMo"><img src="assets/syncgaze.png" width="240" alt="SyncGaze training results"></a> | [SyncGaze](https://github.com/wjyi0615/SyncGaze) | FPS aim coaching, team capstone · Built the score prediction model and its API, then added versioning, release checks and rollback · Found and fixed target leakage<br>[Demo video](https://youtu.be/lA-_gqKWqMo) |
+| <a href="https://github.com/wjyi0615/finrecover"><img src="assets/finrecover.png" width="240" alt="FinRecover recovery drill output"></a> | [FinRecover](https://github.com/wjyi0615/finrecover) | Open-source CLI that restores a PostgreSQL backup in a throwaway container and checks that nothing was cut off<br>[PyPI](https://pypi.org/project/finrecover/) |
 
 ---
 
